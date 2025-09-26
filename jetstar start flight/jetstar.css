@@ -1,0 +1,334 @@
+body{
+    background-color: white;
+    overflow-x: hidden;
+}
+p {
+    list-style-type: none;
+    margin: 600px;
+    width: 450px;
+    font-weight: bold;
+    font-size: larger;
+    background-color: rgba(255, 248, 220, 0.714);
+      
+}
+
+.A{
+    list-style-type: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: end;
+    background-color: white;
+    
+   
+}
+.B{
+    display: block;
+    color: rgb(5, 5, 5);
+    text-align: center;
+    padding: 15px 5px;
+    text-decoration: none;
+    float: left;
+    font-size: small;
+    display: flex;
+    justify-content: end;
+    position: relative;
+    bottom: 65px;
+    height: 5px;
+    
+}
+
+.ab{
+    display: flex;
+    justify-content: end;
+    
+
+}
+
+li a {
+    display: block;
+    color: rgb(5, 5, 5);
+    text-align: center;
+    padding: 15px 15px;
+    text-decoration: none;
+    float: left;
+    font-size: larger;
+    
+}
+li a:hover{
+    background-color:white;
+}
+p1{
+    color:  orangered;
+    font-size: larger;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+p1{
+    position: relative;
+    margin-left: 75px;
+}
+.mg{
+    padding: 15px;
+    height: 60px;
+    width: 140px;
+    position: relative;
+    margin-left: 75px;
+    position: relative;
+    top: 65px;
+
+    
+}
+.img1{
+    position: relative;
+    bottom: 35px;
+    width: 1520px;
+   
+}
+.c{
+    border: 2px solid orangered;
+    background-color: orangered;
+    height: 350px;
+    width: 350px;
+    position: relative;
+    bottom: 452px;
+    margin-left: 75px;
+    border-radius: 15px;
+}
+.D{
+    border: 2px solid orangered;
+    background-color:orangered;
+    height: 120px;
+    width: 300px;
+    padding-right: 45px;
+    border-radius: 15px;
+    position: relative;
+    margin-left: 20px;
+    margin-top: 20px;
+    
+}
+#h{
+    font-style: oblique;
+    font-weight: 1000;
+    letter-spacing: 2px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    align-items: center;    
+    font-size: 30px;
+    color: wheat;
+    
+}
+.E{
+    border: 2px solid gray;
+    background-color: gray;
+    height: 40px; 
+    width: 1521px;;
+    position: relative;
+    bottom: 386px;
+
+}
+.F{
+    border: 2px solid lavender;
+    background-color: lavender;
+    height: 450px; 
+    width: 1520px;
+    position: relative;
+    top: 38px;
+    
+
+}
+.G{
+    border: 2px solid rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255);
+    height: 300px; 
+    width: 1300px;
+    position: relative;
+    bottom: +80px;
+    margin-left: 75px;
+    border-radius: 15px;
+    
+}
+.H{
+    display: flex;
+    
+}
+.ac{
+    font-style: italic;
+    list-style: none;
+    
+}
+h2{
+    position: relative;
+    margin-left: 500px;
+    padding-top: 20px;
+}
+button{
+    height: 40px;
+    width: 120px;
+    position: relative;
+    left: 600px;
+    background-color: orangered;
+    color: white;
+    border: 1px solid wheat;
+    border-radius: 15px;
+    
+    /* margin-right: 45px; */
+    /* padding-right: 15px; */
+}
+.J{
+    border: 1px solid rgb(251, 251, 252);
+    background-color: rgb(255, 255, 255);
+    height: 175px; 
+    width: 1520px;
+    position: relative;
+    top: 38px;
+    
+}
+.container-fluid{
+   position: relative;
+   left: 15px;
+   top: 15px;
+    
+}
+p2{
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    margin-left: 30px;
+}
+.K{
+    border: 1px solid orangered;
+    background-color: orangered;
+    height: 200px; 
+    width: 1520px;
+    position: relative;
+    top: 38px;
+}
+.L{
+    border: 1px solid rgb(255, 255, 255);
+    background-color: rgb(255, 255, 255);
+    height: 150px; 
+    width: 900px;
+    position: relative;
+    top: 24.2px;
+    left: 55px;
+    color: orangered;
+    
+}
+.img2{
+    height: 151px;
+    width: 250px;
+    position: relative;
+    right: 2px;
+    bottom: 2px;
+}
+h3{
+    
+    position: relative;
+    bottom: 140px;
+    left: 280px;
+    
+    
+    
+}
+p4{
+    position: relative;
+    bottom: 170px;
+    left: 280px;
+    
+    
+    
+}
+.M{
+    border: 1px solid #1F2834;
+    background-color:#1F2834;
+    height: 650px; 
+    width: 1520px;
+    position: relative;
+    top: 38px
+}
+.img3{
+    height: 45px;
+    position: relative;
+    left: 50px;
+    top: 30px;
+    
+}
+.ad{
+    color: rgb(252, 252, 252);
+    position: relative;
+    top: 75px;
+    left: 40px;
+    list-style-type: none;
+}
+.ae{
+    color: white;
+    position: relative;
+    left: 300px;
+    bottom: 70px;
+    list-style-type: none;
+}
+.af{
+    color: white;
+    position: relative;
+    left: 550px;
+    bottom: 190px;
+    list-style-type: none;
+}
+.container-fluid{
+    color: rgb(19, 5, 5);
+} 
+p6{
+    padding-left: 45px;  
+}
+#z{
+    position: relative;
+    left: 30px;
+}
+#N{
+    margin-left: 780px;
+    width: 400px;
+    height: 40px;
+    background-color: #0f1f33;
+    border-color: #0f1f33;
+    color: white;
+    position: relative;
+    top: 17px;
+}
+
+/* Add your custom styles here */
+
+.no-underline {
+    text-decoration: none;
+}
+
+.manage-booking-link {
+    text-decoration: none;
+    color: orangered;
+}
+
+.white-hr {
+    color: white;
+    border-color: white;
+}
+
+.white-text {
+    color: white;
+}
+
+.copyright {
+    color: rgb(246, 241, 241);
+}
+
+.spacer {
+    height: 1.5em;
+    list-style: none;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}

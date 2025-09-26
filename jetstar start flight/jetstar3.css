@@ -1,0 +1,161 @@
+body{
+    background-color: rgba(234, 233, 233, 0.867);
+}
+.A{
+    border: 1px solid white;
+    background-color: white;
+    height: 80px;
+    width: 1535px;
+    position: relative;
+    right: 9px;
+    bottom: 8px;
+}
+img{
+    height: 50px;
+    position: relative;
+    left: 20px;
+    top: 20px;
+}
+button{
+    border-color: white;
+    background-color: white;
+    border: none;   
+}
+button:hover{
+    color: orangered;
+}
+#a{
+    position: relative;
+    left: 1350px;
+    bottom: 30px;
+    font-size: xx-large;
+    list-style-type: none;
+    
+}
+#b{
+    position: relative;
+    left: 610px;
+    top: 70px;
+}
+#c{
+    position: relative;
+    left: 440px;
+    top: 90px;
+}
+#d{
+    position: relative;
+    left: 380px;
+    top: 90px;
+}
+.C{
+    border: 1px solid black;
+    background-color: white;
+    height: 550px;
+    width: 500px;
+    position: relative;
+    left: 550px;
+    top: 120px;
+    border: none;
+}
+
+
+#e{
+    position: relative;
+    left: 120px;
+    top: 60px;
+}
+
+#f{
+    position: relative;
+    left: 50px;
+    top: 90px;
+    
+}
+
+#g{
+    position: relative;
+    left: 50px;
+    top: 80px;
+    height: 40px;
+    width: 400px;
+    background-color:  rgba(234, 233, 233, 0.867);
+    border: none;
+}
+
+#h{
+    position: relative;
+    left: 50px;
+    top: 100px;
+}
+/* fghjk */
+#i{
+    position: relative;
+    left: 50px;
+    top: 90px;
+    height: 40px;
+    width: 400px;
+    background-color:  rgba(234, 233, 233, 0.867);
+    border: none;
+}
+#j{
+    position: relative;
+    top: 120px;
+    left: 50px;
+    height: 40px;
+    width: 400px;
+    border: none;
+    background-color: rgb(50, 176, 225);
+    color: white;
+}
+#k{
+    position: relative;
+    top: 170px;
+    left: 50px;
+    height: 40px;
+    width: 400px;
+    border: none;
+    background-color: rgb(186, 8, 8);
+    color: white;
+}
+#l{
+    position: relative;
+    top: 100px;
+    font-style: unset;
+    font-size: x-small;
+    left: 240px;
+}
+#m{
+    position: relative;
+    top: 150px  ;
+}
+
+#n{
+    position: relative;
+    top: 160px;
+    left: 90px;
+}
+
+#o{
+    position: relative;
+    left: 1260px;
+    top: 110px;
+}
+#p{
+    position: relative;
+    left: 90px;
+    top: 180px;
+}
+#q{
+    list-style-type: none;
+    margin-left: 30px;
+    position: relative;
+    text-decoration: none;
+    float: left;
+    left: 1060px;
+    top: 140px;
+    
+}
+
+#g :hover{
+    background-color: aqua;
+}
